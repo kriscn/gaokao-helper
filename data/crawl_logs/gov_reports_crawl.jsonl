@@ -1,0 +1,72 @@
+{"time": "2026-05-27T22:27:28.210412", "crawler": "政府工作报告", "status": "INFO", "detail": "已加载 30 条种子数据，覆盖 10 省市"}
+{"time": "2026-05-27T22:27:28.267933", "crawler": "政府工作报告", "status": "IMPORT", "detail": "北京市 2026年"}
+{"time": "2026-05-27T22:27:28.323026", "crawler": "政府工作报告", "status": "IMPORT", "detail": "北京市 2025年"}
+{"time": "2026-05-27T22:27:28.376106", "crawler": "政府工作报告", "status": "IMPORT", "detail": "北京市 2024年"}
+{"time": "2026-05-27T22:27:28.441616", "crawler": "政府工作报告", "status": "IMPORT", "detail": "上海市 2026年"}
+{"time": "2026-05-27T22:27:28.505632", "crawler": "政府工作报告", "status": "IMPORT", "detail": "上海市 2025年"}
+{"time": "2026-05-27T22:27:28.506632", "crawler": "政府工作报告", "status": "IMPORT", "detail": "上海市 2024年"}
+{"time": "2026-05-27T22:27:28.507633", "crawler": "政府工作报告", "status": "IMPORT", "detail": "广东省 2026年"}
+{"time": "2026-05-27T22:27:28.507633", "crawler": "政府工作报告", "status": "IMPORT", "detail": "广东省 2025年"}
+{"time": "2026-05-27T22:27:28.508664", "crawler": "政府工作报告", "status": "IMPORT", "detail": "广东省 2024年"}
+{"time": "2026-05-27T22:27:28.508664", "crawler": "政府工作报告", "status": "IMPORT", "detail": "深圳市 2026年"}
+{"time": "2026-05-27T22:27:28.509669", "crawler": "政府工作报告", "status": "IMPORT", "detail": "深圳市 2025年"}
+{"time": "2026-05-27T22:27:28.510668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "深圳市 2024年"}
+{"time": "2026-05-27T22:27:28.510668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "江苏省 2026年"}
+{"time": "2026-05-27T22:27:28.511668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "江苏省 2025年"}
+{"time": "2026-05-27T22:27:28.512668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "江苏省 2024年"}
+{"time": "2026-05-27T22:27:28.512668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "浙江省 2026年"}
+{"time": "2026-05-27T22:27:28.513668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "浙江省 2025年"}
+{"time": "2026-05-27T22:27:28.514669", "crawler": "政府工作报告", "status": "IMPORT", "detail": "浙江省 2024年"}
+{"time": "2026-05-27T22:27:28.514669", "crawler": "政府工作报告", "status": "IMPORT", "detail": "山东省 2026年"}
+{"time": "2026-05-27T22:27:28.515668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "山东省 2025年"}
+{"time": "2026-05-27T22:27:28.515668", "crawler": "政府工作报告", "status": "IMPORT", "detail": "山东省 2024年"}
+{"time": "2026-05-27T22:27:28.517172", "crawler": "政府工作报告", "status": "IMPORT", "detail": "四川省 2026年"}
+{"time": "2026-05-27T22:27:28.518176", "crawler": "政府工作报告", "status": "IMPORT", "detail": "四川省 2025年"}
+{"time": "2026-05-27T22:27:28.519175", "crawler": "政府工作报告", "status": "IMPORT", "detail": "四川省 2024年"}
+{"time": "2026-05-27T22:27:28.519175", "crawler": "政府工作报告", "status": "IMPORT", "detail": "湖北省 2026年"}
+{"time": "2026-05-27T22:27:28.520176", "crawler": "政府工作报告", "status": "IMPORT", "detail": "湖北省 2025年"}
+{"time": "2026-05-27T22:27:28.521176", "crawler": "政府工作报告", "status": "IMPORT", "detail": "湖北省 2024年"}
+{"time": "2026-05-27T22:27:28.521176", "crawler": "政府工作报告", "status": "IMPORT", "detail": "天津市 2026年"}
+{"time": "2026-05-27T22:27:28.522176", "crawler": "政府工作报告", "status": "IMPORT", "detail": "天津市 2025年"}
+{"time": "2026-05-27T22:27:28.522176", "crawler": "政府工作报告", "status": "IMPORT", "detail": "天津市 2024年"}
+{"time": "2026-05-27T22:27:28.524176", "crawler": "政府工作报告", "status": "DONE", "detail": "共30条, 10省市"}
+{"time": "2026-05-28T18:40:29.413852", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "上海市 2024年: 404 Client Error: Not Found for url: https://www.shanghai.gov.cn/nw12336/20240123/bfd60d7995894a99b3822df512ddb101.html"}
+{"time": "2026-05-28T18:40:35.763219", "crawler": "政府工作报告全文", "status": "OK", "detail": "上海市 2025年: 41542 字符"}
+{"time": "2026-05-28T18:40:40.430543", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "上海市 2026年: 404 Client Error: Not Found for url: https://www.shanghai.gov.cn/nw12336/20260125/0f111b7c9b8545e78f4ea0f118f4c8d0.html"}
+{"time": "2026-05-28T18:40:47.113783", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "北京市 2024年: 404 Client Error: Not Found for url: https://www.beijing.gov.cn/zhengce/zhengcefagui/202401/t20240129_3526076.html"}
+{"time": "2026-05-28T18:40:53.672542", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "北京市 2025年: 403 Client Error: Forbidden for url: https://www.beijing.gov.cn/zhengce/zhengcefagui/202501/t20250121_3994530.html"}
+{"time": "2026-05-28T18:41:02.522605", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "北京市 2026年: 403 Client Error: Forbidden for url: https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260228_4545451.html"}
+{"time": "2026-05-28T18:41:08.923376", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "四川省 2025年: 404 Client Error: Not Found for url: https://www.sc.gov.cn/10462/10463/2025/1/24/123456.shtml"}
+{"time": "2026-05-28T18:41:19.644114", "crawler": "政府工作报告全文", "status": "OK", "detail": "天津市 2025年: 93510 字符"}
+{"time": "2026-05-28T18:41:28.389182", "crawler": "政府工作报告全文", "status": "OK", "detail": "天津市 2026年: 103692 字符"}
+{"time": "2026-05-28T18:41:37.345303", "crawler": "政府工作报告全文", "status": "OK", "detail": "山东省 2025年: 36096 字符"}
+{"time": "2026-05-28T18:41:43.341447", "crawler": "政府工作报告全文", "status": "OK", "detail": "广东省 2025年: 68288 字符"}
+{"time": "2026-05-28T18:41:49.153796", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "广东省 2026年: 404 Client Error: Not Found for url: http://www.gd.gov.cn/xxts/content/post_4904407.html"}
+{"time": "2026-05-28T18:41:59.117553", "crawler": "政府工作报告全文", "status": "OK", "detail": "江苏省 2025年: 34765 字符"}
+{"time": "2026-05-28T18:42:09.207803", "crawler": "政府工作报告全文", "status": "OK", "detail": "浙江省 2025年: 30129 字符"}
+{"time": "2026-05-28T18:42:15.605046", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "深圳市 2025年: 404 Client Error: Not Found for url: http://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_123456.html"}
+{"time": "2026-05-28T18:42:21.882790", "crawler": "政府工作报告全文", "status": "OK", "detail": "湖北省 2025年: 32411 字符"}
+{"time": "2026-05-28T18:43:53.720075", "crawler": "政府工作报告全文", "status": "OK", "detail": "上海市 2024年: 57460 字符"}
+{"time": "2026-05-28T18:44:00.537041", "crawler": "政府工作报告全文", "status": "OK", "detail": "上海市 2026年: 41221 字符"}
+{"time": "2026-05-28T18:44:08.661958", "crawler": "政府工作报告全文", "status": "OK", "detail": "北京市 2024年: 34257 字符"}
+{"time": "2026-05-28T18:44:16.213817", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "北京市 2025年: 404 Client Error: Not Found for url: https://fgw.beijing.gov.cn/fzggzl/2025bjlh/zxxx/202501/t20250115_3989200.htm"}
+{"time": "2026-05-28T18:44:21.784089", "crawler": "政府工作报告全文", "status": "OK", "detail": "北京市 2026年: 33241 字符"}
+{"time": "2026-05-28T18:44:32.807916", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "天津市 2024年: 404 Client Error: Not Found for url: https://www.tj.gov.cn/zwgk/zfgzbg/202401/t20240126_6691104.html"}
+{"time": "2026-05-28T18:44:40.318487", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "山东省 2024年: 404 Client Error: Not Found for url: http://www.shandong.gov.cn/art/2024/3/20/art_100619_46001.html"}
+{"time": "2026-05-28T18:44:49.172559", "crawler": "政府工作报告全文", "status": "OK", "detail": "广东省 2024年: 35227 字符"}
+{"time": "2026-05-28T18:44:55.895284", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "广东省 2026年: 404 Client Error: Not Found for url: http://www.gd.gov.cn/xxts/content/post_4904407.html"}
+{"time": "2026-05-28T18:45:03.153271", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "江苏省 2024年: 404 Client Error: Not Found for url: https://www.jiangsu.gov.cn/art/2024/2/2/art_64797_11445333.html"}
+{"time": "2026-05-28T18:45:09.783924", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "浙江省 2024年: 404 Client Error:  for url: https://www.zj.gov.cn/art/2024/2/2/art_1229019379_5447301.html"}
+{"time": "2026-05-28T18:45:17.834183", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "湖北省 2024年: 404 Client Error: Not Found for url: https://hubei.gov.cn/zwgk/hbyw/hbywqb/202401/t20240130_5478392.shtml"}
+{"time": "2026-05-28T18:46:38.925484", "crawler": "政府工作报告全文", "status": "OK", "detail": "北京市 2025年: 6710 字符"}
+{"time": "2026-05-28T18:46:47.153230", "crawler": "政府工作报告全文", "status": "OK", "detail": "天津市 2024年: 35995 字符"}
+{"time": "2026-05-28T18:46:51.790930", "crawler": "政府工作报告全文", "status": "FAIL", "detail": "山东省 2024年: 404 Client Error: Not Found for url: http://sthj.shandong.gov.cn/dtxx/hbyw/202401/t20240125_4786044.html"}
+{"time": "2026-05-28T18:46:57.874177", "crawler": "政府工作报告全文", "status": "OK", "detail": "广东省 2026年: 66227 字符"}
+{"time": "2026-05-28T18:47:04.557644", "crawler": "政府工作报告全文", "status": "OK", "detail": "江苏省 2024年: 33116 字符"}
+{"time": "2026-05-28T18:47:13.653268", "crawler": "政府工作报告全文", "status": "OK", "detail": "浙江省 2024年: 43168 字符"}
+{"time": "2026-05-28T18:47:18.965760", "crawler": "政府工作报告全文", "status": "OK", "detail": "湖北省 2024年: 57264 字符"}
+{"time": "2026-05-28T18:48:25.028125", "crawler": "政府工作报告全文", "status": "OK", "detail": "山东省 2024年: 65236 字符"}
+{"time": "2026-05-28T18:48:32.139635", "crawler": "政府工作报告全文", "status": "OK", "detail": "山东省 2026年: 109495 字符"}
+{"time": "2026-05-28T18:48:41.019246", "crawler": "政府工作报告全文", "status": "OK", "detail": "江苏省 2026年: 32731 字符"}
+{"time": "2026-05-28T18:48:49.748901", "crawler": "政府工作报告全文", "status": "OK", "detail": "浙江省 2026年: 47004 字符"}
+{"time": "2026-05-28T18:48:58.465461", "crawler": "政府工作报告全文", "status": "OK", "detail": "湖北省 2026年: 42874 字符"}

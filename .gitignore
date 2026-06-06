@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Database (large binary, not suitable for git)
+data/gaokao.db
+data/gaokao.db.backup-*
+
+# Large raw data files
+5-天津2026.xlsx
+
+# Logs
+*.log
+err.log
+streamlit.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Claude internal
+.claude/
+
+# Large binary / third-party dirs
+data/employment_reports/
+data/uni_images/
+github_refs/
+memory/
+prompts/
+references/
+
+# Temp files
+5-天津2026.xlsx
+_patch_crawler2.py
+transcribe.py
+crawl.bat
+start.bat
+new_style.html
+memory.md

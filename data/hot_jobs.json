@@ -1,0 +1,702 @@
+[
+  {
+    "rank": 1, "job": "算法工程师", "category": "技术研发", "salary": "25-60K",
+    "demand_growth": "+91%", "hot_score": 98,
+    "related_majors": ["计算机科学与技术", "数学与应用数学", "人工智能"],
+    "skills": ["机器学习", "深度学习", "Python", "数据结构与算法"],
+    "source": "脉脉/猎聘 2025"
+  },
+  {
+    "rank": 2, "job": "大模型算法工程师", "category": "AI", "salary": "35-80K",
+    "demand_growth": "+543%", "hot_score": 97,
+    "related_majors": ["人工智能", "计算机科学与技术", "数学与应用数学"],
+    "skills": ["大模型训练", "LLM", "PyTorch", "分布式训练"],
+    "source": "脉脉/猎聘 2025"
+  },
+  {
+    "rank": 3, "job": "AI产品经理", "category": "产品/运营", "salary": "25-60K",
+    "demand_growth": "+369%", "hot_score": 95,
+    "related_majors": ["计算机科学与技术", "人工智能", "工商管理"],
+    "skills": ["产品设计", "AI技术理解", "数据分析", "用户研究"],
+    "source": "脉脉 2025"
+  },
+  {
+    "rank": 4, "job": "嵌入式软件工程师", "category": "技术研发", "salary": "15-40K",
+    "demand_growth": "+45%", "hot_score": 90,
+    "related_majors": ["电子信息工程", "自动化", "计算机科学与技术"],
+    "skills": ["C/C++", "嵌入式Linux", "RTOS", "驱动开发"],
+    "source": "BOSS直聘 2025"
+  },
+  {
+    "rank": 5, "job": "机器人算法工程师", "category": "AI/硬件", "salary": "25-70K",
+    "demand_growth": "+80%", "hot_score": 89,
+    "related_majors": ["机器人工程", "自动化", "计算机科学与技术"],
+    "skills": ["ROS", "SLAM", "运动控制", "计算机视觉"],
+    "source": "猎聘/BOSS 2025"
+  },
+  {
+    "rank": 6, "job": "高性能计算工程师", "category": "技术研发", "salary": "30-80K",
+    "demand_growth": "+65%", "hot_score": 88,
+    "related_majors": ["计算机科学与技术", "数学与应用数学", "电子信息工程"],
+    "skills": ["CUDA", "并行计算", "C++", "GPU优化"],
+    "source": "脉脉 2025（紧缺度TOP1）"
+  },
+  {
+    "rank": 7, "job": "新能源汽车工程师", "category": "汽车/制造", "salary": "18-50K",
+    "demand_growth": "+50%", "hot_score": 87,
+    "related_majors": ["车辆工程", "电气工程及其自动化", "机械工程"],
+    "skills": ["电池管理", "电机控制", "电控系统", "CAN总线"],
+    "source": "BOSS直聘 2025"
+  },
+  {
+    "rank": 8, "job": "芯片设计工程师", "category": "半导体", "salary": "30-80K",
+    "demand_growth": "+55%", "hot_score": 86,
+    "related_majors": ["微电子科学与工程", "电子科学与技术", "电子信息工程"],
+    "skills": ["Verilog", "芯片架构", "EDA工具", "DFT"],
+    "source": "BOSS直聘/猎聘 2025"
+  },
+  {
+    "rank": 9, "job": "产品经理", "category": "产品/运营", "salary": "15-45K",
+    "demand_growth": "+15%", "hot_score": 85,
+    "related_majors": ["工商管理", "计算机科学与技术", "心理学"],
+    "skills": ["产品设计", "数据分析", "用户研究", "项目管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 10, "job": "后端开发工程师", "category": "技术研发", "salary": "18-45K",
+    "demand_growth": "+20%", "hot_score": 84,
+    "related_majors": ["计算机科学与技术", "软件工程"],
+    "skills": ["Java/Go", "分布式系统", "数据库", "微服务"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 11, "job": "数据分析师", "category": "数据", "salary": "12-35K",
+    "demand_growth": "+25%", "hot_score": 83,
+    "related_majors": ["统计学", "数据科学与大数据技术", "数学与应用数学"],
+    "skills": ["SQL", "Python", "数据可视化", "业务分析"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 12, "job": "AI应用开发工程师", "category": "AI", "salary": "20-55K",
+    "demand_growth": "+172%", "hot_score": 82,
+    "related_majors": ["人工智能", "计算机科学与技术", "软件工程"],
+    "skills": ["Python", "API开发", "大模型应用", "RAG"],
+    "source": "BOSS直聘 2025春招"
+  },
+  {
+    "rank": 13, "job": "电工", "category": "蓝领技术", "salary": "8-20K",
+    "demand_growth": "+1100%", "hot_score": 82,
+    "related_majors": ["电气工程及其自动化"],
+    "skills": ["电路维修", "电气安装", "PLC基础", "安全操作"],
+    "source": "BOSS直聘 2025（需求增长11倍）"
+  },
+  {
+    "rank": 14, "job": "半导体工艺工程师", "category": "半导体", "salary": "15-40K",
+    "demand_growth": "+40%", "hot_score": 80,
+    "related_majors": ["微电子科学与工程", "材料科学与工程", "电子科学与技术"],
+    "skills": ["半导体工艺", "光刻", "薄膜沉积", "良率提升"],
+    "source": "BOSS/猎聘 2025"
+  },
+  {
+    "rank": 15, "job": "自动驾驶算法工程师", "category": "AI/汽车", "salary": "30-80K",
+    "demand_growth": "+60%", "hot_score": 79,
+    "related_majors": ["人工智能", "计算机科学与技术", "车辆工程", "自动化"],
+    "skills": ["SLAM", "规划控制", "计算机视觉", "传感器融合"],
+    "source": "猎聘 2025"
+  },
+  {
+    "rank": 16, "job": "前端开发工程师", "category": "技术研发", "salary": "15-35K",
+    "demand_growth": "+10%", "hot_score": 78,
+    "related_majors": ["软件工程", "计算机科学与技术"],
+    "skills": ["React/Vue", "TypeScript", "Node.js", "Web性能优化"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 17, "job": "Java开发工程师", "category": "技术研发", "salary": "15-40K",
+    "demand_growth": "+12%", "hot_score": 77,
+    "related_majors": ["计算机科学与技术", "软件工程"],
+    "skills": ["Java", "Spring Boot", "微服务", "MySQL"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 18, "job": "人工智能科学家", "category": "AI", "salary": "60-150K",
+    "demand_growth": "+50%", "hot_score": 76,
+    "related_majors": ["人工智能", "计算机科学与技术", "数学与应用数学", "物理学"],
+    "skills": ["机器学习理论", "顶级会议论文", "技术创新", "团队领导"],
+    "source": "各平台 2025（最高薪岗位）"
+  },
+  {
+    "rank": 19, "job": "数据工程师", "category": "数据", "salary": "18-45K",
+    "demand_growth": "+30%", "hot_score": 75,
+    "related_majors": ["数据科学与大数据技术", "计算机科学与技术"],
+    "skills": ["Spark", "Hadoop", "数据仓库", "ETL"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 20, "job": "云计算工程师", "category": "技术研发", "salary": "18-50K",
+    "demand_growth": "+35%", "hot_score": 74,
+    "related_majors": ["计算机科学与技术", "软件工程", "网络空间安全"],
+    "skills": ["AWS/阿里云", "Kubernetes", "Docker", "DevOps"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 21, "job": "汽车设计工程师", "category": "汽车/制造", "salary": "15-40K",
+    "demand_growth": "+80%", "hot_score": 73,
+    "related_majors": ["车辆工程", "机械工程", "工业设计"],
+    "skills": ["CATIA", "汽车设计", "CAE仿真", "造型设计"],
+    "source": "猎聘 2025"
+  },
+  {
+    "rank": 22, "job": "销售经理", "category": "销售/市场", "salary": "10-40K",
+    "demand_growth": "+10%", "hot_score": 72,
+    "related_majors": ["市场营销", "工商管理"],
+    "skills": ["销售技巧", "客户管理", "谈判能力", "行业知识"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 23, "job": "结构工程师", "category": "制造/硬件", "salary": "12-35K",
+    "demand_growth": "+20%", "hot_score": 71,
+    "related_majors": ["机械工程", "车辆工程", "材料科学与工程"],
+    "skills": ["SolidWorks", "结构设计", "CAE", "模具知识"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 24, "job": "测试开发工程师", "category": "技术研发", "salary": "15-35K",
+    "demand_growth": "+15%", "hot_score": 70,
+    "related_majors": ["计算机科学与技术", "软件工程"],
+    "skills": ["自动化测试", "Python", "性能测试", "CI/CD"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 25, "job": "金融分析师", "category": "金融", "salary": "15-50K",
+    "demand_growth": "+15%", "hot_score": 69,
+    "related_majors": ["金融学", "经济学", "会计学"],
+    "skills": ["财务分析", "估值建模", "行业研究", "CFA"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 26, "job": "医疗器械工程师", "category": "医疗/硬件", "salary": "15-40K",
+    "demand_growth": "+30%", "hot_score": 68,
+    "related_majors": ["生物医学工程", "机械工程", "电子信息工程"],
+    "skills": ["医疗法规", "产品设计", "质量体系", "嵌入式"],
+    "source": "猎聘 2025"
+  },
+  {
+    "rank": 27, "job": "新能源汽车销售", "category": "销售/市场", "salary": "10-40K",
+    "demand_growth": "+60%", "hot_score": 68,
+    "related_majors": ["市场营销", "车辆工程", "工商管理"],
+    "skills": ["销售能力", "产品讲解", "客户服务", "新能源知识"],
+    "source": "BOSS直聘 2025"
+  },
+  {
+    "rank": 28, "job": "财务经理", "category": "财务/审计", "salary": "15-45K",
+    "demand_growth": "+10%", "hot_score": 67,
+    "related_majors": ["会计学", "财务管理"],
+    "skills": ["财务分析", "预算管理", "税务筹划", "CPA"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 29, "job": "人力资源经理", "category": "职能", "salary": "12-35K",
+    "demand_growth": "+10%", "hot_score": 66,
+    "related_majors": ["人力资源管理", "工商管理", "心理学"],
+    "skills": ["招聘", "员工关系", "绩效考核", "劳动法"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 30, "job": "数据科学家", "category": "数据/AI", "salary": "30-70K",
+    "demand_growth": "+50%", "hot_score": 65,
+    "related_majors": ["统计学", "数据科学与大数据技术", "数学与应用数学"],
+    "skills": ["机器学习", "统计建模", "Python/R", "实验设计"],
+    "source": "脉脉 2025"
+  },
+  {
+    "rank": 31, "job": "量化研究员", "category": "金融", "salary": "30-100K",
+    "demand_growth": "+25%", "hot_score": 64,
+    "related_majors": ["金融工程", "数学与应用数学", "统计学", "计算机科学与技术"],
+    "skills": ["量化策略", "Python/C++", "统计建模", "回测"],
+    "source": "猎聘 2025"
+  },
+  {
+    "rank": 32, "job": "直播主播", "category": "新媒体", "salary": "10-100K",
+    "demand_growth": "+35%", "hot_score": 64,
+    "related_majors": ["播音与主持艺术", "电子商务"],
+    "skills": ["口才", "表现力", "粉丝运营", "带货能力"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 33, "job": "自动化测试工程师", "category": "技术研发", "salary": "12-30K",
+    "demand_growth": "+20%", "hot_score": 63,
+    "related_majors": ["计算机科学与技术", "软件工程", "自动化"],
+    "skills": ["自动化测试框架", "Python", "Selenium", "接口测试"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 34, "job": "视觉设计师", "category": "设计", "salary": "12-35K",
+    "demand_growth": "+15%", "hot_score": 62,
+    "related_majors": ["视觉传达设计", "数字媒体艺术"],
+    "skills": ["Figma/Sketch", "UI设计", "设计系统", "用户研究"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 35, "job": "新媒体运营", "category": "新媒体", "salary": "8-25K",
+    "demand_growth": "+20%", "hot_score": 62,
+    "related_majors": ["新闻传播学", "网络与新媒体", "汉语言文学"],
+    "skills": ["内容创作", "短视频", "粉丝增长", "数据分析"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 36, "job": "机械设计工程师", "category": "制造/硬件", "salary": "10-30K",
+    "demand_growth": "+15%", "hot_score": 61,
+    "related_majors": ["机械工程", "车辆工程"],
+    "skills": ["CAD", "SolidWorks", "机械设计", "工艺"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 37, "job": "全栈工程师", "category": "技术研发", "salary": "20-50K",
+    "demand_growth": "+15%", "hot_score": 60,
+    "related_majors": ["计算机科学与技术", "软件工程"],
+    "skills": ["前后端全栈", "React/Node", "数据库", "系统设计"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 38, "job": "护士", "category": "医疗", "salary": "8-20K",
+    "demand_growth": "+15%", "hot_score": 60,
+    "related_majors": ["护理学"],
+    "skills": ["临床护理", "急救", "医患沟通", "护理管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 39, "job": "市场营销经理", "category": "销售/市场", "salary": "12-40K",
+    "demand_growth": "+10%", "hot_score": 59,
+    "related_majors": ["市场营销", "工商管理", "广告学"],
+    "skills": ["市场策略", "品牌营销", "数字营销", "团队管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 40, "job": "运维工程师", "category": "技术研发", "salary": "12-30K",
+    "demand_growth": "+10%", "hot_score": 58,
+    "related_majors": ["计算机科学与技术", "网络空间安全"],
+    "skills": ["Linux", "Kubernetes", "监控告警", "故障排查"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 41, "job": "游戏开发工程师", "category": "技术研发", "salary": "15-45K",
+    "demand_growth": "+20%", "hot_score": 57,
+    "related_majors": ["计算机科学与技术", "数字媒体艺术", "软件工程"],
+    "skills": ["Unity/Unreal", "C++/C#", "游戏引擎", "图形学"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 42, "job": "临床医生", "category": "医疗", "salary": "10-40K",
+    "demand_growth": "+10%", "hot_score": 57,
+    "related_majors": ["临床医学"],
+    "skills": ["临床诊疗", "医患沟通", "专业技能", "终身学习"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 43, "job": "项目经理", "category": "管理", "salary": "15-40K",
+    "demand_growth": "+10%", "hot_score": 56,
+    "related_majors": ["工商管理", "工程管理", "计算机科学与技术"],
+    "skills": ["项目管理", "PMP", "敏捷开发", "风险管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 44, "job": "电商运营", "category": "运营", "salary": "8-25K",
+    "demand_growth": "+15%", "hot_score": 56,
+    "related_majors": ["电子商务", "市场营销"],
+    "skills": ["店铺运营", "数据分析", "活动策划", "直播运营"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 45, "job": "审计师", "category": "财务/审计", "salary": "10-30K",
+    "demand_growth": "+10%", "hot_score": 55,
+    "related_majors": ["会计学", "审计学"],
+    "skills": ["审计流程", "财务报表", "CPA", "风险识别"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 46, "job": "建筑设计师", "category": "建筑", "salary": "12-40K",
+    "demand_growth": "+5%", "hot_score": 54,
+    "related_majors": ["建筑学", "城乡规划"],
+    "skills": ["建筑设计", "BIM", "CAD", "设计规范"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 47, "job": "网络安全工程师", "category": "技术研发", "salary": "18-50K",
+    "demand_growth": "+30%", "hot_score": 54,
+    "related_majors": ["网络空间安全", "计算机科学与技术"],
+    "skills": ["渗透测试", "安全架构", "密码学", "安全合规"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 48, "job": "物流/供应链经理", "category": "供应链", "salary": "12-35K",
+    "demand_growth": "+20%", "hot_score": 53,
+    "related_majors": ["物流管理", "供应链管理", "管理科学与工程"],
+    "skills": ["供应链优化", "仓储管理", "ERP", "数据分析"],
+    "source": "猎聘 2025"
+  },
+  {
+    "rank": 49, "job": "心理咨询师", "category": "专业服务", "salary": "10-30K",
+    "demand_growth": "+25%", "hot_score": 52,
+    "related_majors": ["心理学"],
+    "skills": ["心理咨询", "心理评估", "危机干预", "伦理规范"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 50, "job": "律师", "category": "专业服务", "salary": "15-60K",
+    "demand_growth": "+10%", "hot_score": 50,
+    "related_majors": ["法学"],
+    "skills": ["法律实务", "诉讼/非诉", "法律研究", "法考A证"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 51, "job": "SLAM算法工程师", "category": "AI/硬件", "salary": "30-70K",
+    "demand_growth": "+72%", "hot_score": 50,
+    "related_majors": ["机器人工程", "自动化", "计算机科学与技术"],
+    "skills": ["SLAM", "多传感器融合", "C++", "3D视觉"],
+    "source": "脉脉 2025"
+  },
+  {
+    "rank": 52, "job": "硬件工程师", "category": "制造/硬件", "salary": "12-30K",
+    "demand_growth": "+15%", "hot_score": 50,
+    "related_majors": ["电子信息工程", "电气工程及其自动化"],
+    "skills": ["电路设计", "PCB Layout", "FPGA", "硬件调试"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 53, "job": "UI/UX设计师", "category": "设计", "salary": "12-40K",
+    "demand_growth": "+10%", "hot_score": 49,
+    "related_majors": ["视觉传达设计", "数字媒体艺术", "产品设计"],
+    "skills": ["Figma", "交互设计", "用户研究", "原型设计"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 54, "job": "环保工程师", "category": "环保/能源", "salary": "8-25K",
+    "demand_growth": "+15%", "hot_score": 48,
+    "related_majors": ["环境科学与工程"],
+    "skills": ["环评", "水处理", "废气治理", "环境监测"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 55, "job": "光伏/储能工程师", "category": "环保/能源", "salary": "15-40K",
+    "demand_growth": "+50%", "hot_score": 48,
+    "related_majors": ["新能源科学与工程", "能源与动力工程", "电气工程及其自动化"],
+    "skills": ["光伏系统", "储能技术", "电力电子", "能源管理"],
+    "source": "BOSS直聘 2025"
+  },
+  {
+    "rank": 56, "job": "口腔医生", "category": "医疗", "salary": "15-60K",
+    "demand_growth": "+15%", "hot_score": 47,
+    "related_majors": ["口腔医学"],
+    "skills": ["口腔诊疗", "正畸", "种植", "修复"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 57, "job": "教师", "category": "教育", "salary": "8-20K",
+    "demand_growth": "+5%", "hot_score": 47,
+    "related_majors": ["教育学", "汉语言文学", "数学与应用数学", "物理学", "英语"],
+    "skills": ["教学能力", "课程设计", "班级管理", "教资"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 58, "job": "电气工程师", "category": "制造/硬件", "salary": "10-30K",
+    "demand_growth": "+15%", "hot_score": 46,
+    "related_majors": ["电气工程及其自动化"],
+    "skills": ["电气设计", "PLC", "继电保护", "电力系统"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 59, "job": "编译开发工程师", "category": "技术研发", "salary": "30-70K",
+    "demand_growth": "+40%", "hot_score": 45,
+    "related_majors": ["计算机科学与技术", "数学与应用数学"],
+    "skills": ["编译器设计", "LLVM", "编程语言", "底层优化"],
+    "source": "猎聘 2025（紧缺岗位）"
+  },
+  {
+    "rank": 60, "job": "宠物医生", "category": "医疗", "salary": "10-30K",
+    "demand_growth": "+30%", "hot_score": 44,
+    "related_majors": ["动物医学"],
+    "skills": ["宠物诊疗", "外科手术", "影像诊断", "客户沟通"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 61, "job": "记者/编辑", "category": "媒体", "salary": "8-25K",
+    "demand_growth": "+5%", "hot_score": 43,
+    "related_majors": ["新闻传播学", "汉语言文学", "广播电视学"],
+    "skills": ["采写", "编辑", "新闻敏感", "多媒体制作"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 62, "job": "会计", "category": "财务/审计", "salary": "8-25K",
+    "demand_growth": "+8%", "hot_score": 43,
+    "related_majors": ["会计学", "财务管理"],
+    "skills": ["做账", "报税", "财务报表", "财务软件"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 63, "job": "公务员", "category": "政府/公共", "salary": "8-22K",
+    "demand_growth": "+5%", "hot_score": 42,
+    "related_majors": ["行政管理", "公共事业管理", "法学", "汉语言文学"],
+    "skills": ["公文写作", "政策理解", "综合协调", "服务意识"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 64, "job": "游戏特效设计师", "category": "设计", "salary": "15-40K",
+    "demand_growth": "+25%", "hot_score": 41,
+    "related_majors": ["数字媒体艺术", "视觉传达设计"],
+    "skills": ["Unity/Unreal特效", "粒子系统", "Shader", "动画"],
+    "source": "猎聘 2025（紧缺TOP5）"
+  },
+  {
+    "rank": 65, "job": "供应链专员", "category": "供应链", "salary": "8-20K",
+    "demand_growth": "+20%", "hot_score": 40,
+    "related_majors": ["供应链管理", "物流管理", "管理科学与工程"],
+    "skills": ["采购", "计划", "库存管理", "ERP"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 66, "job": "翻译", "category": "专业服务", "salary": "8-30K",
+    "demand_growth": "+8%", "hot_score": 39,
+    "related_majors": ["英语", "日语", "法语", "德语", "俄语", "西班牙语"],
+    "skills": ["口译/笔译", "跨文化沟通", "CAT工具", "专业领域知识"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 67, "job": "导游", "category": "旅游", "salary": "8-25K",
+    "demand_growth": "+30%", "hot_score": 38,
+    "related_majors": ["旅游管理"],
+    "skills": ["导游讲解", "行程规划", "应急处理", "多语言"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 68, "job": "社会工作者", "category": "政府/公共", "salary": "6-18K",
+    "demand_growth": "+20%", "hot_score": 37,
+    "related_majors": ["社会工作"],
+    "skills": ["社区服务", "个案工作", "组织协调", "政策执行"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 69, "job": "精算师", "category": "金融", "salary": "20-60K",
+    "demand_growth": "+10%", "hot_score": 36,
+    "related_majors": ["保险学", "数学与应用数学", "统计学"],
+    "skills": ["精算模型", "保险定价", "准备金评估", "精算师证"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 70, "job": "剧本杀/游戏编剧", "category": "文化创意", "salary": "8-30K",
+    "demand_growth": "+40%", "hot_score": 35,
+    "related_majors": ["戏剧影视文学", "汉语言文学"],
+    "skills": ["故事创作", "角色设计", "互动叙事", "逻辑设计"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 71, "job": "食品研发工程师", "category": "制造/硬件", "salary": "8-25K",
+    "demand_growth": "+15%", "hot_score": 34,
+    "related_majors": ["食品科学与工程"],
+    "skills": ["食品工艺", "产品开发", "食品安全", "感官评价"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 72, "job": "跨境电商运营", "category": "运营", "salary": "10-30K",
+    "demand_growth": "+38%", "hot_score": 34,
+    "related_majors": ["电子商务", "国际经济与贸易", "英语"],
+    "skills": ["跨境平台", "海外营销", "供应链", "外语"],
+    "source": "猎聘 2025"
+  },
+  {
+    "rank": 73, "job": "护士长/护理管理", "category": "医疗", "salary": "12-30K",
+    "demand_growth": "+10%", "hot_score": 33,
+    "related_majors": ["护理学"],
+    "skills": ["护理管理", "团队管理", "质量控制", "培训"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 74, "job": "运动康复师", "category": "医疗/体育", "salary": "10-25K",
+    "demand_growth": "+30%", "hot_score": 32,
+    "related_majors": ["康复治疗学", "体育教育"],
+    "skills": ["运动康复", "物理治疗", "功能评估", "健身指导"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 75, "job": "银行客户经理", "category": "金融", "salary": "10-30K",
+    "demand_growth": "+5%", "hot_score": 32,
+    "related_majors": ["金融学", "经济学", "工商管理"],
+    "skills": ["客户关系", "信贷知识", "理财产品", "风险控制"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 76, "job": "射频工程师", "category": "硬件/通信", "salary": "18-45K",
+    "demand_growth": "+20%", "hot_score": 31,
+    "related_majors": ["通信工程", "电子信息工程"],
+    "skills": ["射频电路", "天线设计", "电磁仿真", "微波技术"],
+    "source": "猎聘 2025"
+  },
+  {
+    "rank": 77, "job": "旅游策划师", "category": "旅游", "salary": "8-22K",
+    "demand_growth": "+25%", "hot_score": 30,
+    "related_majors": ["旅游管理"],
+    "skills": ["旅游规划", "产品设计", "目的地营销", "客户服务"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 78, "job": "暖通工程师", "category": "建筑", "salary": "10-28K",
+    "demand_growth": "+10%", "hot_score": 29,
+    "related_majors": ["能源与动力工程", "建筑环境与能源应用工程"],
+    "skills": ["暖通设计", "空调系统", "BIM", "节能技术"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 79, "job": "药物研发科学家", "category": "医疗/研发", "salary": "15-45K",
+    "demand_growth": "+20%", "hot_score": 29,
+    "related_majors": ["药学", "化学", "生物科学"],
+    "skills": ["药物化学", "药理学", "临床研究", "注册法规"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 80, "job": "主持人", "category": "媒体", "salary": "10-40K",
+    "demand_growth": "+10%", "hot_score": 28,
+    "related_majors": ["播音与主持艺术"],
+    "skills": ["主持", "即兴表达", "节目策划", "形象管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 81, "job": "招投标专员", "category": "管理", "salary": "8-20K",
+    "demand_growth": "+15%", "hot_score": 27,
+    "related_majors": ["工程管理", "工商管理", "法学"],
+    "skills": ["招投标法规", "标书制作", "工程造价", "合同管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 82, "job": "视频剪辑师", "category": "新媒体", "salary": "8-25K",
+    "demand_growth": "+30%", "hot_score": 27,
+    "related_majors": ["广播电视编导", "数字媒体艺术"],
+    "skills": ["剪辑", "特效", "调色", "音频处理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 83, "job": "3D建模师", "category": "设计/游戏", "salary": "10-35K",
+    "demand_growth": "+20%", "hot_score": 26,
+    "related_majors": ["数字媒体艺术", "环境设计", "产品设计"],
+    "skills": ["3D建模", "Maya/Blender", "贴图", "渲染"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 84, "job": "药物分析研究员", "category": "医疗/研发", "salary": "10-30K",
+    "demand_growth": "+15%", "hot_score": 25,
+    "related_majors": ["药学", "化学"],
+    "skills": ["HPLC/GC", "分析方法", "质量标准", "GMP"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 85, "job": "测绘工程师", "category": "建筑/工程", "salary": "8-25K",
+    "demand_growth": "+10%", "hot_score": 24,
+    "related_majors": ["测绘工程"],
+    "skills": ["测量", "GPS", "全站仪", "GIS"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 86, "job": "服装设计师", "category": "设计", "salary": "8-30K",
+    "demand_growth": "+10%", "hot_score": 23,
+    "related_majors": ["服装与服饰设计", "服装设计与工程"],
+    "skills": ["服装设计", "版型", "面料", "AI辅助设计"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 87, "job": "营养师", "category": "医疗/健康", "salary": "8-22K",
+    "demand_growth": "+20%", "hot_score": 22,
+    "related_majors": ["食品科学与工程", "预防医学"],
+    "skills": ["营养评估", "膳食指导", "食品安全", "健康教育"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 88, "job": "健身教练", "category": "体育", "salary": "8-30K",
+    "demand_growth": "+20%", "hot_score": 22,
+    "related_majors": ["体育教育", "康复治疗学"],
+    "skills": ["健身指导", "运动营养", "康复训练", "私教服务"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 89, "job": "养老护理员", "category": "医疗/服务", "salary": "6-18K",
+    "demand_growth": "+40%", "hot_score": 21,
+    "related_majors": ["护理学", "养老服务管理", "健康服务与管理"],
+    "skills": ["老年护理", "康复辅助", "急救", "心理安抚"],
+    "source": "多平台 2025（老龄化需求大增）"
+  },
+  {
+    "rank": 90, "job": "摄影师", "category": "媒体/创意", "salary": "8-30K",
+    "demand_growth": "+10%", "hot_score": 20,
+    "related_majors": ["广播电视编导", "数字媒体艺术"],
+    "skills": ["摄影", "灯光", "修图", "视频拍摄"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 91, "job": "软件测试工程师", "category": "技术研发", "salary": "10-25K",
+    "demand_growth": "+5%", "hot_score": 20,
+    "related_majors": ["计算机科学与技术", "软件工程"],
+    "skills": ["测试设计", "缺陷管理", "自动化", "性能测试"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 92, "job": "硬件测试工程师", "category": "制造/硬件", "salary": "10-25K",
+    "demand_growth": "+10%", "hot_score": 19,
+    "related_majors": ["电子信息工程", "电气工程及其自动化"],
+    "skills": ["硬件测试", "仪器仪表", "可靠性测试", "测试报告"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 93, "job": "知识产权顾问", "category": "专业服务", "salary": "10-30K",
+    "demand_growth": "+15%", "hot_score": 18,
+    "related_majors": ["法学", "知识产权"],
+    "skills": ["专利撰写", "商标注册", "知识产权法", "专利分析"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 94, "job": "环境监测工程师", "category": "环保/能源", "salary": "8-22K",
+    "demand_growth": "+12%", "hot_score": 17,
+    "related_majors": ["环境科学与工程"],
+    "skills": ["环境监测", "采样分析", "仪器操作", "数据分析"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 95, "job": "航空工程师", "category": "制造/硬件", "salary": "15-40K",
+    "demand_growth": "+15%", "hot_score": 16,
+    "related_majors": ["航空航天工程"],
+    "skills": ["飞行器设计", "空气动力学", "CAE", "复合材料"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 96, "job": "畜牧业技术员", "category": "农业", "salary": "6-18K",
+    "demand_growth": "+15%", "hot_score": 15,
+    "related_majors": ["动物科学", "动物医学"],
+    "skills": ["养殖技术", "疫病防控", "饲料营养", "牧场管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 97, "job": "农业技术员", "category": "农业", "salary": "6-18K",
+    "demand_growth": "+15%", "hot_score": 14,
+    "related_majors": ["农学", "植物保护", "园艺"],
+    "skills": ["种植技术", "病虫害防治", "设施农业", "农业管理"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 98, "job": "地质灾害工程师", "category": "地质/工程", "salary": "10-30K",
+    "demand_growth": "+10%", "hot_score": 13,
+    "related_majors": ["地质工程", "土木工程"],
+    "skills": ["地质勘察", "灾害评估", "岩土工程", "监测预警"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 99, "job": "图书管理员", "category": "公共服务", "salary": "6-18K",
+    "demand_growth": "+5%", "hot_score": 12,
+    "related_majors": ["图书情报与档案管理"],
+    "skills": ["图书管理", "信息检索", "数字图书馆", "读者服务"],
+    "source": "多平台 2025"
+  },
+  {
+    "rank": 100, "job": "水利工程师", "category": "建筑/工程", "salary": "10-28K",
+    "demand_growth": "+10%", "hot_score": 11,
+    "related_majors": ["水利水电工程"],
+    "skills": ["水利设计", "水文分析", "水工结构", "项目管理"],
+    "source": "多平台 2025"
+  }
+]

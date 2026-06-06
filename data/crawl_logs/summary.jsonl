@@ -1,0 +1,42 @@
+{"time": "2026-05-27T21:51:10.448855", "crawler": "setup", "status": "INFO", "detail": "VBS 安装脚本已生成: F:\\TraeProject\\gaokao-helper\\data\\crawl_logs\\install_task.vbs"}
+{"time": "2026-05-27T23:37:08.042219", "crawler": "setup", "status": "INFO", "detail": "VBS: F:\\TraeProject\\gaokao-helper\\scripts\\install_tasks.vbs"}
+{"time": "2026-05-27T23:40:38.312196", "crawler": "setup", "status": "INFO", "detail": "VBS: F:\\TraeProject\\gaokao-helper\\scripts\\install_tasks.vbs"}
+{"time": "2026-05-28T19:30:16.568096", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-05-28T19:30:17.693435", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-05-28T19:30:26.446163", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-05-28T19:30:27.539942", "crawler": "调度器", "status": "DONE", "detail": "3/3 成功"}
+{"time": "2026-05-28T20:38:03.374815", "crawler": "setup", "status": "INFO", "detail": "VBS: F:\\TraeProject\\gaokao-helper\\scripts\\install_tasks.vbs"}
+{"time": "2026-05-29T19:30:12.517297", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-05-29T19:30:19.775870", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-05-29T19:30:26.575339", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-05-29T19:30:27.625999", "crawler": "调度器", "status": "DONE", "detail": "3/3 成功"}
+{"time": "2026-05-31T02:00:31.334416", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:00:43.923377", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:00:52.505606", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:00:54.571982", "crawler": "大学数据", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:01:13.805429", "crawler": "教育部政策", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:01:30.539270", "crawler": "产业前沿", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:01:47.989021", "crawler": "人才供需", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:02:14.192964", "crawler": "高考情报", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T02:12:15.209681", "crawler": "教师数据", "status": "TIMEOUT", "detail": "超过10分钟"}
+{"time": "2026-05-31T02:12:16.214430", "crawler": "调度器", "status": "DONE", "detail": "8/9 成功"}
+{"time": "2026-05-31T19:30:15.538895", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T19:30:16.621962", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T19:30:25.283087", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-05-31T19:30:26.286436", "crawler": "调度器", "status": "DONE", "detail": "3/3 成功"}
+{"time": "2026-06-02T19:30:09.690062", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-06-02T19:30:10.893146", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-06-02T19:30:21.165020", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-06-02T19:30:22.173138", "crawler": "调度器", "status": "DONE", "detail": "3/3 成功"}
+{"time": "2026-06-03T19:30:12.035419", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-06-03T19:30:19.292446", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-06-03T19:30:28.889828", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-06-03T19:30:29.893223", "crawler": "调度器", "status": "DONE", "detail": "3/3 成功"}
+{"time": "2026-06-04T19:30:12.245217", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-06-04T19:30:19.659554", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-06-04T19:30:28.915813", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-06-04T19:30:29.926294", "crawler": "调度器", "status": "DONE", "detail": "3/3 成功"}
+{"time": "2026-06-05T19:30:21.777564", "crawler": "新闻联播", "status": "OK", "detail": "完成"}
+{"time": "2026-06-05T19:30:23.020682", "crawler": "新闻AI分析", "status": "OK", "detail": "完成"}
+{"time": "2026-06-05T19:30:31.912306", "crawler": "录取数据", "status": "OK", "detail": "完成"}
+{"time": "2026-06-05T19:30:32.922525", "crawler": "调度器", "status": "DONE", "detail": "3/3 成功"}

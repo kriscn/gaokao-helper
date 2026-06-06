@@ -1,0 +1,22 @@
+[data-testid="stMetricValue"] {
+    color: var(--text-primary) !important;
+    font-weight: 800 !important;
+}
+[data-testid="stMetricLabel"] {
+    color: var(--text-muted) !important;
+    font-weight: 500 !important;
+}
+.stCheckbox label { color: var(--text-primary) !important; }
+.stCheckbox [data-testid="stWidgetLabel"] { color: var(--text-primary) !important; }
+.stCodeBlock { background: var(--card) !important; border: 1px solid var(--border) !important; }
+hr { border-color: var(--border-light) !important; margin: 1.5rem 0 !important; }
+.stSpinner > div { border-color: var(--accent) !important; }
+strong { color: var(--text-primary); font-weight: 700; }
+a { color: var(--accent); transition: color 0.15s ease; }
+a:hover { color: var(--accent-hover); }
+[data-testid="stDataEditor"] { background: var(--card) !important; border-color: var(--border) !important; }
+@media (max-width: 768px) {
+    .block-container { padding: 1rem !important; }
+    .dashboard-header { padding: 1.5rem !important; }
+    .dashboard-header h1 { font-size: 1.5rem !important; }
+}

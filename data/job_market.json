@@ -1,0 +1,734 @@
+{
+  "crawled_at": "2026-05-31T15:35:29.755267",
+  "shortage_from_web": [],
+  "zhilian_report": [
+    {
+      "source": "智联招聘",
+      "url": "https://www.zhaopin.com/research/",
+      "crawled_at": "2026-05-31T15:35:29.443718",
+      "text_length": 21,
+      "preview": "Security Verification"
+    }
+  ],
+  "shortage_ranking": {
+    "source": "人社部",
+    "period": "2025-Q4",
+    "description": "全国招聘大于求职'最缺工'的100个职业排行（2025年第四季度）",
+    "rankings": [
+      {
+        "rank": 1,
+        "job": "营销员",
+        "demand_index": 100.0,
+        "category": "营销/销售",
+        "related_majors": [
+          "市场营销",
+          "电子商务",
+          "工商管理"
+        ]
+      },
+      {
+        "rank": 2,
+        "job": "保洁员",
+        "demand_index": 96.8,
+        "category": "居民服务",
+        "related_majors": [
+          "社会工作",
+          "环境工程",
+          "公共事业管理"
+        ]
+      },
+      {
+        "rank": 3,
+        "job": "家政服务员",
+        "demand_index": 93.2,
+        "category": "居民服务",
+        "related_majors": [
+          "社会工作",
+          "教育学",
+          "公共事业管理"
+        ]
+      },
+      {
+        "rank": 4,
+        "job": "保安员",
+        "demand_index": 90.1,
+        "category": "居民服务",
+        "related_majors": [
+          "公共安全管理",
+          "治安学",
+          "社会工作"
+        ]
+      },
+      {
+        "rank": 5,
+        "job": "快递员",
+        "demand_index": 87.5,
+        "category": "物流/运输",
+        "related_majors": [
+          "交通运输",
+          "物流工程",
+          "航运管理",
+          "物流管理"
+        ]
+      },
+      {
+        "rank": 6,
+        "job": "车工",
+        "demand_index": 84.3,
+        "category": "制造业",
+        "related_majors": [
+          "自动化",
+          "材料科学与工程",
+          "工业工程",
+          "材料成型及控制工程",
+          "电气工程及其自动化",
+          "机械设计制造及其自动化",
+          "机械工程"
+        ]
+      },
+      {
+        "rank": 7,
+        "job": "焊工",
+        "demand_index": 81.0,
+        "category": "制造业",
+        "related_majors": [
+          "自动化",
+          "材料科学与工程",
+          "工业工程",
+          "材料成型及控制工程",
+          "电气工程及其自动化",
+          "机械工程"
+        ]
+      },
+      {
+        "rank": 8,
+        "job": "餐厅服务员",
+        "demand_index": 78.2,
+        "category": "餐饮/旅游",
+        "related_majors": [
+          "酒店管理",
+          "食品科学与工程",
+          "旅游管理"
+        ]
+      },
+      {
+        "rank": 9,
+        "job": "客户服务管理员",
+        "demand_index": 75.6,
+        "category": "客服/支持",
+        "related_majors": [
+          "电子商务",
+          "公共事业管理",
+          "工商管理"
+        ]
+      },
+      {
+        "rank": 10,
+        "job": "房地产经纪人",
+        "demand_index": 72.9,
+        "category": "房地产",
+        "related_majors": [
+          "市场营销",
+          "工商管理",
+          "房地产经营管理"
+        ]
+      },
+      {
+        "rank": 11,
+        "job": "网络销售",
+        "demand_index": 70.1,
+        "category": "营销/销售",
+        "related_majors": [
+          "市场营销",
+          "电子商务",
+          "国际经济与贸易"
+        ]
+      },
+      {
+        "rank": 12,
+        "job": "采购员",
+        "demand_index": 67.8,
+        "category": "采购/贸易",
+        "related_majors": [
+          "国际经济与贸易",
+          "物流管理",
+          "采购管理"
+        ]
+      },
+      {
+        "rank": 13,
+        "job": "市场营销专业人员",
+        "demand_index": 65.2,
+        "category": "营销/销售",
+        "related_majors": [
+          "市场营销",
+          "电子商务",
+          "工商管理"
+        ]
+      },
+      {
+        "rank": 14,
+        "job": "电工",
+        "demand_index": 63.0,
+        "category": "制造业",
+        "related_majors": [
+          "自动化",
+          "材料科学与工程",
+          "工业工程",
+          "电子信息工程",
+          "电气工程及其自动化",
+          "机械工程"
+        ]
+      },
+      {
+        "rank": 15,
+        "job": "医务人员",
+        "demand_index": 60.5,
+        "category": "医疗/健康",
+        "related_majors": [
+          "药学",
+          "临床医学",
+          "医学检验技术",
+          "护理学",
+          "公共卫生"
+        ]
+      }
+    ]
+  },
+  "enterprise_demand": {
+    "source": "企业库(299家)",
+    "total_companies": 299,
+    "type_breakdown": {
+      "央企": 137,
+      "国企": 75,
+      "民企": 75,
+      "独角兽": 11,
+      "合资": 1
+    },
+    "industry_demand": {
+      "金融/银行": 286,
+      "互联网/科技": 192,
+      "建筑": 144,
+      "重工": 128,
+      "航空": 120,
+      "消费电子": 109,
+      "医药": 108,
+      "电力": 100,
+      "能源": 99,
+      "汽车": 99,
+      "食品/农业": 96,
+      "核工业": 91,
+      "钢铁": 90,
+      "通讯电子": 88,
+      "交通/基建": 80,
+      "船舶": 72,
+      "船运": 72,
+      "石油": 63,
+      "半导体": 63,
+      "综合": 60,
+      "航天": 50,
+      "化工": 48,
+      "生物医药": 48,
+      "科技/制造": 40,
+      "互联网/电商": 38,
+      "军工": 36,
+      "电子信息系统": 36,
+      "汽车/新能源": 34,
+      "医药/研发": 24,
+      "粮食": 20,
+      "电商/快时尚": 18,
+      "社交/电商": 18,
+      "新能源": 18,
+      "综合/投资": 18,
+      "节能环保": 16,
+      "互联网/服务": 16,
+      "游戏": 16,
+      "通信/科技": 10,
+      "金融/科技": 10,
+      "服务": 10,
+      "医药/健康": 9,
+      "半导体/新能源": 9,
+      "互联网/安全": 8,
+      "港口/物流": 8,
+      "出行/科技": 7,
+      "新能源/电池": 7,
+      "汽车/检测": 6
+    },
+    "top_majors": [
+      {
+        "major": "机械工程",
+        "company_count": 142
+      },
+      {
+        "major": "自动化",
+        "company_count": 139
+      },
+      {
+        "major": "计算机科学与技术",
+        "company_count": 123
+      },
+      {
+        "major": "材料科学与工程",
+        "company_count": 109
+      },
+      {
+        "major": "电子信息工程",
+        "company_count": 94
+      },
+      {
+        "major": "能源与动力工程",
+        "company_count": 89
+      },
+      {
+        "major": "电气工程及其自动化",
+        "company_count": 76
+      },
+      {
+        "major": "统计学",
+        "company_count": 65
+      },
+      {
+        "major": "化学工程与工艺",
+        "company_count": 60
+      },
+      {
+        "major": "软件工程",
+        "company_count": 56
+      },
+      {
+        "major": "工商管理",
+        "company_count": 53
+      },
+      {
+        "major": "市场营销",
+        "company_count": 44
+      },
+      {
+        "major": "经济学",
+        "company_count": 42
+      },
+      {
+        "major": "通信工程",
+        "company_count": 41
+      },
+      {
+        "major": "国际经济与贸易",
+        "company_count": 40
+      },
+      {
+        "major": "会计学",
+        "company_count": 37
+      },
+      {
+        "major": "金融学",
+        "company_count": 37
+      },
+      {
+        "major": "法学",
+        "company_count": 36
+      },
+      {
+        "major": "交通运输",
+        "company_count": 34
+      },
+      {
+        "major": "数据科学与大数据技术",
+        "company_count": 32
+      },
+      {
+        "major": "信息安全",
+        "company_count": 31
+      },
+      {
+        "major": "新能源科学与工程",
+        "company_count": 31
+      },
+      {
+        "major": "环境工程",
+        "company_count": 30
+      },
+      {
+        "major": "财务管理",
+        "company_count": 29
+      },
+      {
+        "major": "工业设计",
+        "company_count": 29
+      },
+      {
+        "major": "物流管理",
+        "company_count": 29
+      },
+      {
+        "major": "核工程与核技术",
+        "company_count": 28
+      },
+      {
+        "major": "土木工程",
+        "company_count": 28
+      },
+      {
+        "major": "工程管理",
+        "company_count": 28
+      },
+      {
+        "major": "数学与应用数学",
+        "company_count": 28
+      }
+    ],
+    "top_schools": [
+      {
+        "school": "清华大学",
+        "company_count": 223
+      },
+      {
+        "school": "浙江大学",
+        "company_count": 215
+      },
+      {
+        "school": "上海交通大学",
+        "company_count": 204
+      },
+      {
+        "school": "华中科技大学",
+        "company_count": 181
+      },
+      {
+        "school": "哈尔滨工业大学",
+        "company_count": 170
+      },
+      {
+        "school": "天津大学",
+        "company_count": 144
+      },
+      {
+        "school": "北京大学",
+        "company_count": 127
+      },
+      {
+        "school": "西安交通大学",
+        "company_count": 86
+      },
+      {
+        "school": "华南理工大学",
+        "company_count": 83
+      },
+      {
+        "school": "电子科技大学",
+        "company_count": 73
+      },
+      {
+        "school": "复旦大学",
+        "company_count": 72
+      },
+      {
+        "school": "南开大学",
+        "company_count": 64
+      },
+      {
+        "school": "北京航空航天大学",
+        "company_count": 61
+      },
+      {
+        "school": "东南大学",
+        "company_count": 61
+      },
+      {
+        "school": "武汉大学",
+        "company_count": 61
+      },
+      {
+        "school": "同济大学",
+        "company_count": 59
+      },
+      {
+        "school": "重庆大学",
+        "company_count": 58
+      },
+      {
+        "school": "西安电子科技大学",
+        "company_count": 57
+      },
+      {
+        "school": "中国科学技术大学",
+        "company_count": 54
+      },
+      {
+        "school": "北京理工大学",
+        "company_count": 54
+      },
+      {
+        "school": "北京邮电大学",
+        "company_count": 51
+      },
+      {
+        "school": "南京大学",
+        "company_count": 50
+      },
+      {
+        "school": "武汉理工大学",
+        "company_count": 43
+      },
+      {
+        "school": "大连理工大学",
+        "company_count": 41
+      },
+      {
+        "school": "中山大学",
+        "company_count": 36
+      },
+      {
+        "school": "中国人民大学",
+        "company_count": 36
+      },
+      {
+        "school": "中央财经大学",
+        "company_count": 30
+      },
+      {
+        "school": "华北电力大学",
+        "company_count": 29
+      },
+      {
+        "school": "西安建筑科技大学",
+        "company_count": 28
+      },
+      {
+        "school": "厦门大学",
+        "company_count": 28
+      }
+    ]
+  },
+  "employment_quality": {
+    "source": "数据库统计",
+    "schools_with_baoyan": 53,
+    "a_class_disciplines": 86,
+    "top_baoyan_rates": [
+      {
+        "school": "清华大学",
+        "rate": 76.0
+      },
+      {
+        "school": "中国科学院大学",
+        "rate": 64.4
+      },
+      {
+        "school": "北京大学",
+        "rate": 62.7
+      },
+      {
+        "school": "中国科学技术大学",
+        "rate": 61.4
+      },
+      {
+        "school": "北京航空航天大学",
+        "rate": 51.8
+      },
+      {
+        "school": "南京大学",
+        "rate": 51.7
+      },
+      {
+        "school": "上海科技大学",
+        "rate": 45.7
+      },
+      {
+        "school": "上海交通大学",
+        "rate": 43.5
+      },
+      {
+        "school": "北京理工大学",
+        "rate": 43.5
+      },
+      {
+        "school": "复旦大学",
+        "rate": 42.0
+      },
+      {
+        "school": "浙江大学",
+        "rate": 40.3
+      },
+      {
+        "school": "同济大学",
+        "rate": 37.7
+      },
+      {
+        "school": "西安交通大学",
+        "rate": 37.5
+      },
+      {
+        "school": "哈尔滨工程大学",
+        "rate": 36.6
+      },
+      {
+        "school": "北京协和医学院",
+        "rate": 36.3
+      }
+    ]
+  },
+  "salary_reference": {
+    "source": "麦可思研究院《2025年中国本科生就业报告》、薪酬网、智联招聘",
+    "national_avg": 6199,
+    "year": "2024-2025",
+    "note": "2024届本科毕业半年后月收入，麦可思口径",
+    "top_majors": [
+      {
+        "major": "信息安全",
+        "salary": 7599,
+        "category": "计算机/网络安全"
+      },
+      {
+        "major": "微电子科学与工程",
+        "salary": 7282,
+        "category": "集成电路"
+      },
+      {
+        "major": "电子科学与技术",
+        "salary": 7215,
+        "category": "电子信息"
+      },
+      {
+        "major": "自动化",
+        "salary": 7108,
+        "category": "智能制造"
+      },
+      {
+        "major": "软件工程",
+        "salary": 7092,
+        "category": "计算机"
+      },
+      {
+        "major": "材料成型及控制工程",
+        "salary": 7077,
+        "category": "材料/制造"
+      },
+      {
+        "major": "光电信息科学与工程",
+        "salary": 7076,
+        "category": "光电/信息"
+      },
+      {
+        "major": "电子信息科学与技术",
+        "salary": 7058,
+        "category": "电子信息"
+      },
+      {
+        "major": "机械设计制造及其自动化",
+        "salary": 7051,
+        "category": "机械/制造"
+      },
+      {
+        "major": "机械电子工程",
+        "salary": 7018,
+        "category": "机械/自动化"
+      },
+      {
+        "major": "计算机科学与技术",
+        "salary": 6850,
+        "category": "计算机"
+      },
+      {
+        "major": "电气工程及其自动化",
+        "salary": 6725,
+        "category": "电气/能源"
+      },
+      {
+        "major": "数据科学与大数据技术",
+        "salary": 6620,
+        "category": "数据科学"
+      },
+      {
+        "major": "通信工程",
+        "salary": 6500,
+        "category": "通信/信息"
+      },
+      {
+        "major": "人工智能",
+        "salary": 6480,
+        "category": "人工智能"
+      },
+      {
+        "major": "金融学",
+        "salary": 6350,
+        "category": "金融"
+      },
+      {
+        "major": "统计学",
+        "salary": 6280,
+        "category": "统计/数据"
+      },
+      {
+        "major": "会计学",
+        "salary": 5800,
+        "category": "财会"
+      },
+      {
+        "major": "临床医学",
+        "salary": 5700,
+        "category": "医疗"
+      },
+      {
+        "major": "法学",
+        "salary": 5200,
+        "category": "法律"
+      }
+    ],
+    "by_industry": [
+      {
+        "industry": "信息技术/互联网",
+        "avg_salary": 7800,
+        "growth": "高"
+      },
+      {
+        "industry": "金融/银行",
+        "avg_salary": 7500,
+        "growth": "中"
+      },
+      {
+        "industry": "电子/通信",
+        "avg_salary": 7200,
+        "growth": "高"
+      },
+      {
+        "industry": "能源/化工",
+        "avg_salary": 6800,
+        "growth": "中"
+      },
+      {
+        "industry": "制造业",
+        "avg_salary": 6500,
+        "growth": "中"
+      },
+      {
+        "industry": "建筑/房地产",
+        "avg_salary": 6200,
+        "growth": "低"
+      },
+      {
+        "industry": "教育/培训",
+        "avg_salary": 5500,
+        "growth": "中"
+      },
+      {
+        "industry": "医疗/健康",
+        "avg_salary": 5800,
+        "growth": "高"
+      },
+      {
+        "industry": "批发/零售",
+        "avg_salary": 5300,
+        "growth": "低"
+      },
+      {
+        "industry": "文化/传媒",
+        "avg_salary": 5100,
+        "growth": "低"
+      }
+    ]
+  },
+  "sources_summary": {
+    "web_sources_ok": false,
+    "zhilian_ok": true,
+    "enterprise_ok": true
+  }
+}

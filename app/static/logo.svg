@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f2efe8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8e4dc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#b87a6a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a06a5a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="peakGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" style="stop-color:#7a9a7a;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#9aba9a;stop-opacity:0.5" />
+    </linearGradient>
+  </defs>
+
+  <!-- 圆角背景 -->
+  <rect x="8" y="8" width="240" height="240" rx="32" fill="url(#bgGrad)" stroke="#ded9d0" stroke-width="1.5"/>
+
+  <!-- 山形装饰（登高） -->
+  <polyline points="76,100 96,70 116,100" fill="none" stroke="url(#peakGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="86,100 108,62 130,100" fill="none" stroke="#7a9a7a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+  <polyline points="66,100 96,60 126,100" fill="none" stroke="#7a9a7a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+
+  <!-- 印章"志"字（左侧） -->
+  <rect x="74" y="118" width="42" height="42" rx="6" fill="none" stroke="url(#sealGrad)" stroke-width="2.5" opacity="0.85"/>
+  <text x="95" y="147" font-family="'STKaiti','KaiTi','Noto Serif SC','SimSun',serif" font-size="28" font-weight="600" fill="url(#sealGrad)" text-anchor="middle" opacity="0.9">志</text>
+
+  <!-- 主标题：登科 -->
+  <text x="140" y="137" font-family="'STKaiti','KaiTi','Noto Serif SC','SimSun',serif" font-size="52" font-weight="700" fill="#3d3b35" letter-spacing="8">登科</text>
+
+  <!-- 底部装饰线 -->
+  <line x1="74" y1="172" x2="190" y2="172" stroke="#b87a6a" stroke-width="1.5" opacity="0.3"/>
+  <line x1="74" y1="175" x2="170" y2="175" stroke="#7a8fa6" stroke-width="1" opacity="0.2"/>
+
+  <!-- 副标题 -->
+  <text x="95" y="195" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#8a8680" font-weight="500" letter-spacing="3">高考志愿 · 未来规划</text>
+
+  <!-- 英文 -->
+  <text x="185" y="205" font-family="Georgia,'Times New Roman',serif" font-size="10" fill="#b87a6a" font-style="italic" letter-spacing="1.5" text-anchor="end">DengKe</text>
+
+  <!-- 底部小点装饰 -->
+  <circle cx="74" cy="222" r="2" fill="#ded9d0" opacity="0.5"/>
+  <circle cx="82" cy="222" r="2" fill="#ded9d0" opacity="0.5"/>
+  <circle cx="90" cy="222" r="2" fill="#ded9d0" opacity="0.5"/>
+</svg>

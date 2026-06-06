@@ -1,0 +1,72 @@
+[
+  {
+    "crawled_at": "2026-05-28T22:30:11.135189",
+    "results": [
+      {
+        "source": "人社部-就业",
+        "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/jiuye/",
+        "type": "policy",
+        "crawled_at": "2026-05-28T22:30:02.711179",
+        "text_length": 0,
+        "topics": [],
+        "topic_count": 0,
+        "preview": ""
+      },
+      {
+        "source": "智联招聘-报告",
+        "url": "https://www.zhaopin.com/research/",
+        "type": "report",
+        "crawled_at": "2026-05-28T22:30:07.855040",
+        "text_length": 21,
+        "topics": [],
+        "topic_count": 0,
+        "preview": "Security Verification"
+      }
+    ],
+    "summary": {
+      "sources": 2,
+      "topics_found": 0
+    }
+  },
+  {
+    "crawled_at": "2026-05-31T02:01:47.917012",
+    "results": [
+      {
+        "source": "人社部-就业",
+        "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/jiuye/",
+        "type": "policy",
+        "crawled_at": "2026-05-31T02:01:32.358851",
+        "text_length": 0,
+        "topics": [],
+        "topic_count": 0,
+        "preview": ""
+      },
+      {
+        "source": "人社部-统计",
+        "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/zwgk/sjrs/",
+        "type": "policy",
+        "crawled_at": "2026-05-31T02:01:38.005624",
+        "text_length": 0,
+        "topics": [],
+        "topic_count": 0,
+        "preview": ""
+      },
+      {
+        "source": "国家统计局-就业",
+        "url": "https://www.stats.gov.cn/sj/zxfb/",
+        "type": "policy",
+        "crawled_at": "2026-05-31T02:01:44.296242",
+        "text_length": 13876,
+        "topics": [
+          "平均工资"
+        ],
+        "topic_count": 1,
+        "preview": "版权所有: 国家统计局&emsp;&emsp;联系我们&emsp;&emsp;服务条款&emsp;&emsp;网站地图\n地址: 北京市西城区月坛南街57号 (100826)\n京ICP备05034670号-2 \n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t 京公网安备 11040102700142号\n网站标识码bm36000002\n\t\t\t\t\t联系方式: 010-68783311-->\n京ICP备05034670号-2\n京公网安备 11040102700142号\n网站标识码bm36000002\n联系方式: 010-68783311\n-->\n\t\t\t\t\n\t\t\t\t\t EN\n-->\n\t\t\t\t\n\t\t\t搜索\n时政要闻\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t统计新闻\n当前位置：\n\t首页>数据>数据发布\n2026年1—4月份全国规模以上工业企业利润增长18.2%\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t2026年1—4月份全国规模以上工业企业利润增长18.2%\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t2026年1—4月份全国规"
+      }
+    ],
+    "summary": {
+      "sources": 3,
+      "topics_found": 1
+    }
+  }
+]
